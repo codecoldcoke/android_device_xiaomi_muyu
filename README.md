@@ -1,5 +1,7 @@
 **English** | [简体中文](README.zh-CN.md)
 
+> **AI processing note:** This repository and its documentation were prepared and are maintained with **DeepSeek V4.1 Flash 1214** on behalf of the device owner.
+
 #  Device Tree for Xiaomi Pad 7 Pro (muyu)
 
 > Modified device tree for LineageOS 24.0 / Android 17 on the official **HyperOS 4.0.4.0.XOYCNXM China (CN / domestic)** base.
