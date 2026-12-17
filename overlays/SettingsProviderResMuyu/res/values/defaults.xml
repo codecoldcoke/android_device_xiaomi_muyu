@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     Copyright (C) 2022 The LineageOS Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <!-- Default for Settings.Global.DEVICE_NAME $1=MODEL-->
+    <string name="def_device_name_simple">Xiaomi Pad 7 Pro</string>
+
+    <!-- Auto-rotate on by default: tablet, and the setup gesture tutorial asks to rotate -->
+    <bool name="def_accelerometer_rotation">true</bool>
+
+    <!-- AOSP soft keyboard should remain available when a physical keyboard is attached. -->
+    <bool name="def_show_ime_with_hard_keyboard">true</bool>
+</resources>

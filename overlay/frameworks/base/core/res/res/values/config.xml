@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Device build-time framework resource overrides for muyu (used with the official vendor). -->
+<resources>
+    <!-- Display refresh rate configuration, matching FrameworkResOverlayCommon. -->
+    <integer name="config_defaultPeakRefreshRate">144</integer>
+    <integer name="config_defaultRefreshRate">0</integer>
+    <integer name="config_keyguardMaxRefreshRate">60</integer>
+
+    <!-- Battery LED colors: green while charging/full. -->
+    <integer name="config_notificationsBatteryLowARGB">0xFF00FF00</integer>
+    <integer name="config_notificationsBatteryMediumARGB">0xFF00FF00</integer>
+    <integer name="config_notificationsBatteryFullARGB">0xFF00FF00</integer>
+</resources>

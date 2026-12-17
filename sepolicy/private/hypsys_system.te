@@ -1,0 +1,4 @@
+type hypsys_system, domain, coredomain;
+permissive hypsys_system;
+type hypsys_system_exec, exec_type, file_type, system_file_type;
+init_daemon_domain(hypsys_system)

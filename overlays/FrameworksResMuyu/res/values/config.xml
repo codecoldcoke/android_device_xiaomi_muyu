@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Device-specific framework configuration for muyu. -->
+<resources>
+    <!-- Battery LED colors: green while charging/full.  Battery light pulse is
+         disabled by default in LineageBatteryLights so it is charging-only. -->
+    <integer name="config_notificationsBatteryLowARGB">0xFF00FF00</integer>
+    <integer name="config_notificationsBatteryMediumARGB">0xFF00FF00</integer>
+    <integer name="config_notificationsBatteryFullARGB">0xFF00FF00</integer>
+</resources>
